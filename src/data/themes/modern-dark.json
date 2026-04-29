@@ -1,0 +1,37 @@
+{
+    "id": "modern-dark-v1",
+    "name": "Modern Dark",
+    "description": "A sleek, high-contrast dark theme with animated components.",
+    "globalStyles": {
+        "fontFamily": "'Syne', sans-serif",
+        "backgroundColor": "#000000",
+        "color": "#ffffff"
+    },
+    "globalClasses": "bg-black text-white min-h-screen selection:bg-yellow-500 selection:text-black",
+    "sections": [
+        {
+            "id": "hero",
+            "type": "HeroModern",
+            "props": {
+                "showScrollIndicator": true,
+                "accentColor": "text-yellow-500"
+            }
+        },
+        {
+            "id": "skills",
+            "type": "SkillsBento",
+            "wrapperClasses": "py-20 px-4 md:px-10 max-w-7xl mx-auto",
+            "props": {
+                "title": "My Toolbox"
+            }
+        },
+        {
+            "id": "projects",
+            "type": "ProjectsSpotlight",
+            "wrapperClasses": "py-20 px-4 md:px-10 bg-zinc-900",
+            "props": {
+                "title": "Featured Work"
+            }
+        }
+    ]
+}
